@@ -45,7 +45,7 @@ export default async function ListingsPage() {
         <div className="rounded-lg border border-dashed border-border p-10 text-center">
           <p className="font-medium">No listings yet</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            Track a product you've posted on Facebook Marketplace.
+            Track a product you&apos;ve posted on Facebook Marketplace.
           </p>
         </div>
       ) : (
