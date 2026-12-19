@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  FlipPH design tokens.
+  Palette is drawn from Philippine peso-green ledgers and sari-sari store
+  signage rather than generic SaaS defaults: a deep teal-green anchor,
+  a warm mango accent for action/money-positive states, and a warm paper
+  background (not cream+terracotta, not near-black+neon).
+*/
+@layer base {
+  :root {
+    --background: 40 25% 97%;        /* warm paper #FAF8F4 */
+    --foreground: 170 30% 10%;       /* near-black teal-ink */
+
+    --card: 0 0% 100%;
+    --card-foreground: 170 30% 10%;
+
+    --primary: 168 45% 20%;          /* deep peso-ledger teal #1B4B43-ish */
+    --primary-foreground: 40 25% 97%;
+
+    --secondary: 168 20% 93%;
+    --secondary-foreground: 168 45% 20%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 170 10% 40%;
+
+    --accent: 36 85% 56%;            /* warm mango #ECA43B */
+    --accent-foreground: 170 30% 10%;
+
+    --destructive: 6 72% 48%;
+    --destructive-foreground: 40 25% 97%;
+
+    --border: 40 15% 87%;
+    --input: 40 15% 87%;
+    --ring: 168 45% 20%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+/* Peso currency figures use the display face at a fixed tabular setting
+   so amounts stay aligned in tables and stat cards. */
+.font-display {
+  font-family: var(--font-display), sans-serif;
+  font-variant-numeric: tabular-nums;
+}
